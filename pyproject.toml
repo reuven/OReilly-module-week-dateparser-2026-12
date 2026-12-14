@@ -14,5 +14,5 @@ dependencies = [
     "plotly",
     "pyarrow",
     "xlrd",
-    "dateparser",
+    "dateparser>=1.5.1",
 ]
